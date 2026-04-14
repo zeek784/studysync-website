@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StudySync</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #ffffff;
+      color: #1e293b;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+    header {
+      background: #2563eb;
+      color: white;
+      padding: 56px 0;
+    }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { font-size: 3rem; margin-bottom: 12px; }
+    h2 { font-size: 2rem; margin-bottom: 20px; }
+    h3 { font-size: 1.25rem; margin-bottom: 12px; }
+    .subtitle { font-size: 1.25rem; margin-bottom: 18px; }
+    .section { padding: 56px 0; }
+    .alt { background: #f8fafc; }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: start;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .card {
+      background: white;
+      border-radius: 18px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      padding: 28px;
+    }
+    .mission-badge {
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      background: #2563eb;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+      font-weight: 700;
+    }
+    .center { text-align: center; }
+    .org-top {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      padding: 16px 36px;
+      border-radius: 14px;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+    .org-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .org-box {
+      background: #e2e8f0;
+      padding: 24px 16px;
+      border-radius: 14px;
+      text-align: center;
+      font-weight: 600;
+    }
+    .button {
+      display: inline-block;
+      background: #2563eb;
+      color: white;
+      text-decoration: none;
+      padding: 14px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      margin-top: 16px;
+    }
+    footer {
+      background: #0f172a;
+      color: white;
+      padding: 32px 0;
+      text-align: center;
+    }
+    @media (max-width: 900px) {
+      .grid-2, .grid-3, .org-grid { grid-template-columns: 1fr; }
+      h1 { font-size: 2.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>StudySync</h1>
+      <p class="subtitle">Organize. Study. Succeed.</p>
+      <p>A smart academic planning app built to help college students manage assignments, schedules, deadlines, and study collaboration in one place.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>Welcome to StudySync</h2>
+          <p>StudySync is a mobile and web-based platform designed for college students who need a better way to stay organized. Instead of switching between planners, calendars, and notes apps, students can manage everything in one streamlined system.</p>
+          <p>The app includes assignment tracking, class scheduling, deadline reminders, study planning, shared notes, and group study support. It is built to improve productivity and reduce academic stress.</p>
+        </div>
+        <div class="card center">
+          <div class="mission-badge">SS</div>
+          <h3>StudySync Mission</h3>
+          <p>To empower college students to achieve academic success by providing an intelligent, all-in-one platform for organizing schedules, tracking assignments, and enhancing collaboration through innovative technology.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2 class="center">Core Features</h2>
+        <div class="grid-3">
+          <div class="card"><h3>Assignment Tracking</h3><p>Keep upcoming work, due dates, and priorities in one clear dashboard.</p></div>
+          <div class="card"><h3>Schedule Management</h3><p>Organize class times, study blocks, and daily academic responsibilities.</p></div>
+          <div class="card"><h3>AI Reminders</h3><p>Receive smart reminders and productivity suggestions based on your workload.</p></div>
+          <div class="card"><h3>Study Planning</h3><p>Break big assignments into manageable tasks and create realistic study sessions.</p></div>
+          <div class="card"><h3>Shared Notes</h3><p>Collaborate with classmates through shared materials and class notes.</p></div>
+          <div class="card"><h3>Group Study</h3><p>Coordinate study sessions and improve teamwork with built-in collaboration tools.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container center">
+        <h2>Organizational Chart</h2>
+        <div class="card">
+          <div class="org-top">CEO</div>
+          <div class="org-grid">
+            <div class="org-box">CTO (Technology)</div>
+            <div class="org-box">CFO (Finance)</div>
+            <div class="org-box">CMO (Marketing)</div>
+            <div class="org-box">COO (Operations)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container grid-2">
+        <div class="card">
+          <h2>Founder & CEO</h2>
+          <p>Zach Robinson is a college student and Division I athlete majoring in Finance. Through balancing academics, athletics, and personal responsibilities, he recognized how difficult it can be for students to stay organized. That experience inspired the creation of StudySync, a platform designed to simplify academic life and help students perform at a higher level.</p>
+          <p>His interests in business, technology, leadership, and student success shape the vision behind StudySync and its mission to support college students through smart, practical innovation.</p>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom: 24px;">
+            <h3>Elevator Pitch</h3>
+            <p>StudySync was created to solve a real problem faced by college students: staying on top of assignments, schedules, and study time. By bringing these tools into one platform, StudySync helps students stay organized, reduce stress, and improve academic performance.</p>
+          </div>
+          <div class="card">
+            <h3>Professional Links</h3>
+            <p><strong>LinkedIn:</strong> linkedin.com/in/yourprofile</p>
+            <p><strong>Email:</strong> yourname@email.com</p>
+            <a class="button" href="#">Download Resume (PDF)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p><strong>StudySync</strong></p>
+      <p>Built for college student success.</p>
+    </div>
+  </footer>
+</body>
+</html>
